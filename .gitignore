@@ -1,0 +1,6 @@
+bin/
+obj/
+*.net.dll
+_quarantine/
+.vscode/
+.idea/
